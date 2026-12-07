@@ -1,0 +1,2 @@
+# Powerbi_sales_Dashboard_Project
+Powerbi_Sales_Dashboard_Project is all about excuetive level summary dashboard
